@@ -6,6 +6,7 @@
 **Impact Tolerance:** 40 m/sec  
 **Max Temp:** 900 K  
 **Stored Volume:** 100 L  
+**OSE Workshop Recipe** 100 MaterialKits
 
 Not just a foundation module for Pathfinder, the Saddle is _the_ foundation module. Without a Saddle, your base is likely to experience the Kraken as it loads into the scene and jumps unexpectedly into the sky. As a result, it is important to bolt the Saddle properly into the ground. See below for details.
 
