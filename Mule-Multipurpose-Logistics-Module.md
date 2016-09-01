@@ -4,7 +4,8 @@
 **Research:** Advanced Construction  
 **Research Cost:** 9,000  
 **Max Temp:** 2,000 K  
-**Max Storage Volume:** 5,600 L  
+**Max Storage Volume:** 5,600 L 
+**OSE Workshop Recipe:** 1,000 MaterialKits 
 
 Similar to [NASA's Multipurpose Logistics Modules,](http://www.nasa.gov/mission_pages/station/structure/elements/mplm.html) Mule Multipurpose Logistics Module (MLM) is a rigid container that's designed to hold a wide variety of [[resources|Pathfinder-Resources]] available in Pathfinder. With [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111-1-0-4-Kerbal-Inventory-System-%28KIS%29-1-2-2) installed, the Mule provides storage space for your stuff. Even when configured to store a resource, the Mule can hold up to 200 liters of items.
 
