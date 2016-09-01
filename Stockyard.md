@@ -4,7 +4,8 @@
 **Research:** Advanced Metalworks (Stockyard 250), Meta Materials (Stockyard 375)  
 **Unlock Cost:** 4,000   
 **Impact Tolerance:** 45 m/sec  
-**Max Temp:** 900 K    
+**Max Temp:** 900 K   
+**OSE Workshop Recipe:** 2,100 MaterialKits (Stockyard 250), ?? (Stockyard 375 - Not printable by either [[Blacksmith|Blacksmith-OSE-Workshop]] or [[Clockworks|Clockworks-3D-Print-Shop]])
 
 The Stockyard 250 and Stockyard 375 are designed to oversee construction efforts on new vessels by providing an inflatable space dock. They require the [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/threads/59545-1-0-4-Extraplanetary-Launchpads-v5-2-90-exp-beware-of-dragons) mod to function properly. In addition to building new vessels, the Stockyards can recycle them by enabling the recycler and flying a vessel into the dock.
 
