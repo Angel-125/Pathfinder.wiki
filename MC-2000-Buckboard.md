@@ -5,6 +5,7 @@
 **Research Cost:** 3,800  
 **Max Temp:** 2,000 K  
 **Max Storage Volume:** 2,000 L  
+**OSE Workshop Recipe:** 200 MaterialKits
 
 Larger cousin to the MC-1000, the MC-2000 Buckboard is a storage container that holds a small amount of resources. It has the exact same dimensions as the SC-62 standard storage container found in the [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111-1-0-4-Kerbal-Inventory-System-%28KIS%29-1-2-2), except that it is twice as long. It can be mounted to the KIS SM-62 mounting rack as well as mounted to the Buffalo Flatbeds. Additionally, you can radially attach a Buckboard to your vessel, and even stack Buckboards on top of each other as well as on top of a Ponderosa.
 #Usage  
