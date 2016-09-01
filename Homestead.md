@@ -6,6 +6,7 @@
 **Unlock Cost:** 24,000  
 **Impact Tolerance:** 15 m/sec  
 **Max Temp:** 900 K  
+**OSE Workshop Recipe:** ???  - Not printable by either [[Blacksmith|Blacksmith-OSE-Workshop]] or [[Clockworks|Clockworks-3D-Print-Shop]]  
 
 The Homestead is an expandable module for use in orbit that can be configured for a variety of different uses. In Pathfinder, the Homestead offers habitation, science, and industrial configurations. It benefits from the Pathfinder Geology Lab's Metallurgy, Geology, and Chemical research.
 
