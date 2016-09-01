@@ -4,7 +4,8 @@
 **Research:** Advanced Construction  
 **Research Cost:** 4,000  
 **Max Temp:** 2,000 K  
-**Max Storage Volume:** 31,320 L 
+**Max Storage Volume:** 31,320 L  
+**OSE Workshop Recipe:** 125 MaterialKits, 50 ExoticMinerals  
 
 The Chuckwagon Inflatable Multipurpose Warehouse (IMW) holds a large amount of different resources. It requires the [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111-1-0-4-Kerbal-Inventory-System-%28KIS%29-1-2-2) in order to carry it on a kerbal's back. You can radially attach the Chuckwagon to your vessel; it takes an Engineer to assemble the IMW.
 #Usage  
