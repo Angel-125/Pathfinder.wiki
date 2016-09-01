@@ -4,6 +4,7 @@
 **Research:** Space Exploration  
 **Research Cost:** 12,000
 **Max Temp:** 1,000 K  
+**OSE Workshop Recipe:** 3,000 MaterialKits  
 
 In the stock game, the M700 Survey Scanner is used to perform an orbital survey of a planet from polar orbit in order to determine what resources it has. The M700 is available fairly late in the game, but Pathfinder provides an option that is available earlier: the Thermal Emissions/Reflections Radiometer with Automated Integrated Network (TERRAIN).
 
