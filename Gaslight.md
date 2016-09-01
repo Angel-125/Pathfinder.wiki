@@ -5,6 +5,7 @@
 **Research Cost:** 3,200  
 **Max Temp:** 2,000 K  
 **Max Storage Volume:** 200 L  
+**OSE Workshop Recipe:** 100 MaterialKits  
 
 Need a light? The Gaslight Telescopic Lamppost has you covered. Simply bolt the lamppost into the ground (remember to drop it onto the ground first before grabbing it again and attaching it to the ground), connect one of its [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-0-24-2-Kerbal-Attachment-System-%28KAS%29-0-4-8-Fixed-for-0-24-2-x86-x64-%29) pipe connectors to a connector on your base, and turn on the lights. The pole will automatically extend before turning the lights on. You can also extend and retract the lamppost as desired.
 
