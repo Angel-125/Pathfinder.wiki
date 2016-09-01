@@ -5,6 +5,7 @@
 **Research Cost:** 2,500  
 **Max Temp:** 1,200 K  
 **Max Storage Volume:** 250 L  
+**OSE Workshop Recipe:** 100 MaterialKits  
 
 The first power generation option available in Pathfinder, the Poncho Deployable Solar Blanket is a step up from the stock OX-STAT solar panel. While it is equal to ten OX-STAT panels, it costs as much as fifteen of them. But the Poncho has the advantage of reducing the part count for your base for the same amount electrical power generation.
 
