@@ -7,6 +7,7 @@
 **Impact Tolerance:** 15 m/sec  
 **Max Temp:** 900 K  
 **Stored Volume:** 509.21 L  
+**OSE Workshop Recipe:** 125 MaterialKits, 50 ExoticMinerals  
 
 The Hacienda is Pathfinder's industrial module. While not needed for prospecting missions, the Hacienda offers industrial configurations such as power generation, production of rocket fuels, creating Equipment, 3D printing large components, and managing the production of entire vessels. It benefits from the Pathfinder Geology Lab's Metallurgy research. The module is equipped with a special node called ImpactTransform to support drilling modules. Currently, the Hot Springs makes use of this node to support the geothermal tap.
   
