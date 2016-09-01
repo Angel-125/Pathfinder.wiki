@@ -6,6 +6,7 @@
 **Impact Tolerance:** 40 m/sec  
 **Max Temp:** 900 K  
 **Stored Volume:** 950 L  
+**OSE Workshop Recipe:** 100 MaterialKits  
 
 The Spyglass Survey Module is designed to oversee construction efforts on new vessels. It requires the [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/threads/59545-1-0-4-Extraplanetary-Launchpads-v5-2-90-exp-beware-of-dragons) mod to function properly. You'll also need to hammer several survey stakes into the ground to mark your construction area. Consult Extraplanetary Launchpads documentation for details.
 
