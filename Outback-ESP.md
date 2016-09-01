@@ -5,6 +5,7 @@
 **Research Cost:** 800  
 **Max Temp:** 2,000 K  
 **Max Storage Volume:** 250 L (KIS storage), 78.4 L (resources)  
+**OSE Workshop Recipe:** 25 MaterialKits  
 
 The Outback is a tiny storage container that holds a small amount of a wide variety of resources. It requires the [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111-1-0-4-Kerbal-Inventory-System-%28KIS%29-1-2-2) in order to carry it on a kerbal's back. You can radially attach the Outback to your vessel; it does not require an Engineer to do so.
 #Usage  
