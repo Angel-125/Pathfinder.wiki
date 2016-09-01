@@ -6,6 +6,7 @@
 **Impact Tolerance:** 40 m/sec  
 **Max Temp:** 900 K  
 **Stored Volume:** 500 L  
+**OSE Workshop Recipe:** 150 MaterialKits
 
 The Switchback is a 4-way hub module designed to provide radial attachment points for a variety of different modules. It is equipped with a solar panel that generates 0.7 ElectricCharge per second, and it has a small amount of Kerbal Inventory System storage. The Switchback also has a KAS pipe for attaching pipes to. It can be carried on the back of a kerbal.
 
