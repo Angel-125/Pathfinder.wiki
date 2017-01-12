@@ -15,7 +15,7 @@ Requires Kerbal Inventory System (KIS) and Kerbal Attachment System (KAS) by Kos
 [[Base Design|Base-Design]]  
 [[Pathfinder Parts List|Pathfinder-Parts-List]]  
 [[Pathfinder Resources|Pathfinder-Resources]]  
-[[Distributed Bases|Distributes-Bases]]  
+[[Distributed Bases|Distributed-Bases]]  
 [[Pathfinder Settings|Pathfinder-Settings]]  
 [[Simplified Mode|Simplified-Mode]]  
 [[Creating Custom Play Modes|Creating-Custom-Play-Modes]]  
