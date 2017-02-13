@@ -1778,13 +1778,13 @@ PART
 	modMass = 0
 	modSize = (0.0, 0.0, 0.0)
 	link = WBI.Flatbed1uStd_4294287864
-	link = WBI.TrailerHitch_4294275550
+	link = WBI.TrailerHitch2_4294275550
 	link = WBI.OmniWheel_4294222292
 	link = WBI.OmniWheel_4294221430
 	link = WBI.OmniWheel_4294218680
 	link = WBI.OmniWheel_4294217862
 	attN = top,WBI.Flatbed1uStd_4294287864
-	attN = back,WBI.TrailerHitch_4294275550
+	attN = back,WBI.TrailerHitch2_4294275550
 	attN = front,WBI.Chassis2u_4294293906
 	attN = left,WBI.OmniWheel_4294221430
 	attN = left2,WBI.OmniWheel_4294222292
@@ -2665,7 +2665,7 @@ PART
 }
 PART
 {
-	part = WBI.TrailerHitch_4294275550
+	part = WBI.TrailerHitch2_4294275550
 	partName = Part
 	pos = -3.199,14.2115,1.370281E-06
 	attPos = 0,0,0
