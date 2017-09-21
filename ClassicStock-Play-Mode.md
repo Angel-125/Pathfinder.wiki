@@ -1,4 +1,4 @@
-Inspired by the resource system proposed by NovaSilisko and HarvestR for KSP 0.19,
+Inspired by the [resource system proposed by NovaSilisko and HarvestR](http://i.imgur.com/08hdJyj.png) for KSP 0.19,
 Classic Stock is a Play Mode that uses a new set of resources:
 ![](https://github.com/Angel-125/Pathfinder/wiki/ClassicStockResourceFlow.png)
 Each template switches over to use the resources in their converters. Below is the complete list with the exception of converters created to support 3rd party mods.
