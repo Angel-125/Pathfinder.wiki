@@ -1,4 +1,4 @@
-![](https://github.com/Angel-125/Pathfinder/wiki/DocSciLab.jpg)
+﻿![](https://github.com/Angel-125/Pathfinder/wiki/DocSciLab.jpg)
 **Mass:** 0.25t (unconfigured. Configured mass varies)  
 **Crew Capacity:** 2  
 **Cost:** 1,500  
@@ -49,7 +49,10 @@ In addition to reconfiguring the Doc in the field, you can reconfigure it in the
 Below is a summary of the Doc’s configurations. For more information, click on the links provided.  
 ### Doc Commercial Science Lab  
 Link: [[Doc Science lab|Doc-Science-Lab-Configuration]]  
-Named after the module itself, the Doc Commercial Science Lab provides similar functionality to the stock Mobile Processing Lab. The Doc is best suited for ground-based operations and isn't particularly good in orbit. But unlike the stock lab, the Doc lets you take your researched Science and convert it to Reputation and Funds.  
+Named after the module itself, the Doc Commercial Science Lab provides similar functionality to the stock Mobile Processing Lab. The Doc is best suited for ground-based operations and isn't particularly good in orbit. But unlike the stock lab, the Doc lets you take your researched Science and convert it to Reputation and Funds.
+### Gas Dynamic Lab  
+Link: [[Gas Dynamics Lab|Gas-Dynamics-Lab]]  
+The Gas Dynamics lab is focused on research into various gas-phase materials and their uses.
 ### Sunburn Fusion Lab  
 Link: [[Sunburn Fusion Lab|Sunburn-Fusion-Lab]]  
 This lab is suited for making FusionPellets for fusion reactors, and Coolant for heat radiators.  
