@@ -7,5 +7,7 @@ The Claim Jumper is one of the configurations for the [[Hacienda Inflatable Fact
 
 Below is the ops window for the Clockworks:  
 ![](https://github.com/Angel-125/Pathfinder/wiki/ClaimjumperOpsView1.jpg)  
-As you can see from the screenshot, the Claim Jumper has no converters of its own. However, right-clicking on the Hacienda will display the following context menu:    
+Right-clicking on the Hacienda will display the following context menu:    
 ![](https://github.com/Angel-125/Pathfinder/wiki/ClaimjumperOpsView2.jpg)  
+There is one converter available:
+![](https://github.com/Angel-125/Pathfinder/wiki/ClaimjumperFlow.png) 
