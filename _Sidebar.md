@@ -1,7 +1,7 @@
 [[Getting Started: Setting Up A Base|Getting-Started---Setting-Up-A-Base]]  
 [[Base Design|Base-Design]]  
 [[Pathfinder Parts List|Pathfinder-Parts-List]]  
-[[Pathfinder Resources|Pathfinder-Resources]]  
+[[Classic Stock Play Mode|Classic-Stock-Play-Mode]]  
 [[Distributed Bases|Distributed-Bases]]  
 [[Pathfinder Settings|Pathfinder-Settings]]  
 [[Simplified Mode|Simplified-Mode]]  
