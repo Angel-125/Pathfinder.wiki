@@ -29,12 +29,7 @@ Once a planet's soil has been researched, the Geology Lab opens up new capabilit
 **Vessel Status:** Each satellite reports its last known status, the Science it has collected during its geological survey, and enables you to quickly switch focus to the satellite.  
 # Prospecting  
 The Pathfinder lab is capable of sifting through Dirt to find ExoticMinerals and RareMetals. These valuable resources are used in some 3D printing processes and can be returned to Kerbin for a profit. The Prospector converter has the following recipe:  
-**Inputs**  
-_Dirt:_ 2 units/sec  
-_ElectricCharge:_ 5 units/sec  
-**Output**  
-_RareMetals:_ 0.015 units/sec  
-_ExoticMinerals:_ 0.015 units/sec  
+![](https://github.com/Angel-125/Pathfinder/wiki/GeoLabFlow.png)
 # Improving Production Efficiency  
 After you've successfully performed your initial analysis, not only will you be able to take core samples with the Gold Digger, you'll be able to use the core samples in your research projects. if successful, your projects will help improve the production efficiency of your resource converters.
 

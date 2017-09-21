@@ -31,17 +31,8 @@ In addition to GeoEnergy, the Hot Springs needs 5,000 liters of Water to work it
 Below is the ops window for the Hot Springs:  
 ![](https://github.com/Angel-125/Pathfinder/wiki/HotSpringsOpsView1.jpg)  
 
-There are no converters available for the geothermal plant, but it does have a custom view:  
-![](https://github.com/Angel-125/Pathfinder/wiki/HotSpringsOpsView2.jpg)  
-**Status (1):** This field shows the current status of the geothermal plant.  
-**Efficiency (2):** This field shows you how efficient the power plant is. The rating is affected by the current biome's efficiency bonus for Metallurgy.  
-**Time Until Maintenance (3):** This field shows you how long you have until the next maintenance check. Once time runs out, Pathfinder makes a check to see if the plant can continue to operate. A good result means no change, while a bad result increases the probability that the plant will fail on the next maintenance check. A catastrophic result means that the plant stops operating and needs repairs.  
-***  
-You'll need 500 RocketParts to effect repairs. Skilled Engineers can reduce that amount. Remember, you can adjust the need for RocketParts in the [[Pathfinder Settings|Pathfinder-Settings]] window, and eliminate the possibility of breakage altogether.  
-***  
-**Failure Probability (4):** This field lists the probability that the Hot Springs will fail on its next maintenance check. A good result will not change the failure probability, while a great result will actually reduce the failure probability. By contrast, a failed check will reduce the failure probability, and a catastrophic result will break the plant.  
-**Geothermal Power (5):** Press this button to start or stop the power generation.  
-**Geothermal Tap (6):** Press this button to start or stop the geothermal tap. You will need a supply of GeoEnergy along with Water in order to power you generator.  
+There is one converter for the Hot Springs:
+![](https://github.com/Angel-125/Pathfinder/wiki/HotSpringsFlow.png)  
 # Designer's Notes  
 You can't have a mod based on geology research without having a geothermal energy plant. I wanted something that would work practically everywhere, but some on the forums suggested to limit the plant to a few planets and moons. Then I found out that [the Moon isn't geologically dead!](http://www.space.com/14632-moon-dead-geologic-activity-monitored.html) That's all I needed to know to apply my "plausible deniability" approach to physics in order to let the Hot Springs work on many planets in the Kerbol system.
 
