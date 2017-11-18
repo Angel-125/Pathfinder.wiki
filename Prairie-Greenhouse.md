@@ -32,7 +32,7 @@ _Oxygen:_ 0.000115 units/sec
 **Required**  
 _Dirt:_ 705 units  
 
-#USI-LS  
+# USI-LS  
 With USI-LS installed, the Prairie uses the following recipe:  
 **Inputs**  
 _Water:_ 0.0002 units/sec  
