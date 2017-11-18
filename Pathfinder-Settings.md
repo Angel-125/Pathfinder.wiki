@@ -19,7 +19,7 @@ If this option is checked, then you will need an appropriately skilled kerbal to
 Some parts, such as the power generators and TERRAIN resource scanner can break down. if they do, then you'll need to EVA a kerbal to effect repairs. When you repair the part, this option, if checked, signifies that it will take RocketParts to repair.
 ## Parts can break  
 Similarly, if checked, then parts can break down. You can prevent that from happening by unchecking this option.  
-#Pathfinder Settings (Space Center Menu)  
+# Pathfinder Settings (Space Center Menu)  
 At the Space Center, the Pathfinder Settings menu has an additional option: Play Mode.  
 ![](https://github.com/Angel-125/Pathfinder/wiki/PathfinderSettings2.jpg)  
 Pressing the Play Mode button will display the following menu:  
