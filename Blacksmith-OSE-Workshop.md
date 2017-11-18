@@ -12,5 +12,5 @@ The Blacksmith is one of the configurations for the [[Ponderosa Inflatable Modul
 **Open Workshop (3):** Click this button to open the OSE Workshop window.  
 **Open Recycler (4):** Click this button to open the OSE Recycler window.  
 
-#Designer's Notes  
+# Designer's Notes  
 OSE Workshop is really great when combined with the Hacienda's Iron Works configuration and a drill. You'll be able to simulate In-Situ Resource Utilization to produce more components for your base, just like NASA is thinking of doing for future Mars missions. There's nothing like living off the land...
