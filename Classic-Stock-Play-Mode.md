@@ -3,6 +3,26 @@ Classic Stock is a Play Mode inspired by the [resource system proposed by NovaSi
 As a niche mod, it enables many things that the Community Resource Pack does but with a working asteroid scanning function and without needing to provide a very lengthy resource library that usually goes over 50% unused at a given time by most players.
 * **New Classic Stock resource flowchart**
 ![Flowchart update for Pathfinder v1.25 and later](https://i.imgur.com/lSSljoy.png)
+## Resources
+* **Atmosphere**: Equivalent to IntakeAtm, it is the raw catch-all resource for intakes that don't depend on Oxygen, and for any engines that also don't need Oxygen. Prospectors that work in atmosphere and in space are able to sift all other raw resources out of this once they are present at the current celestial body.
+* **Blutonium**: Raw radioactive material which is dug up from the ground.
+* **Explodium**: Equivalent of Nuclear Saltwater. Do not attempt to swim in, ingest, or handle with bare skin.
+* **GemStones**: Precious stones with all colors and internal arrangements. Their primary purpose is for funding the next great mission.
+* **GrayWater**: Water is not actually clean as we know it by default. Drinkable, otherwise pure water nearly always must be filtered from this.
+* **Hexagen**: The Helium-alike resource. Very plentiful at stars and gas planets.
+* **Hydrokerbon**: Raw material rich in hydrons and kerbons. It converts with 100% efficiency into two propellants that are greater than and equal to LiquidFuel, and can be fissioned for Propellium.
+* **IntakeLqd**: Equivalent to Atmosphere but for prospectors that operate only while splashed and submerged.
+* **Minerite**: Particular common materials not found in Ore such as salts and semi-precious crystals.
+* **Nitronite**: Nitrates, inorganic compound helpful to life forms. Fairly important for creating propellants or their oxidizers, namely MonoPropellant / BamOxide, and Oxium. This is particularly abundant at Kerbin-like worlds.
+* **Oxium**: Pure Oxygen. Less awkward than "Oxidizer" for use in potential resource chains not involved with propellants.
+* **PreciousMetals**: Rare, high value metals. Their primary purpose is for funding the next great mission but they can also serve very well in industrial processes.
+* **Propellium**: Cryogenic fuel, liquid hydrons. It is best found very near stars and at gas giants.
+* **Rock**: Can be found/treated as space dust. More abundant than Ore and the major constituent of planets. Can contain Ore. Easiest to harvest. Does not convert well but can be effective in a pinch.
+* **Slag**: Waste product from Ore refinement, major component of Konkrete.
+* **Water**: As you know it, pure and usable for many processes, but it is not all-present by default. In most cases it needs to be filtered from GrayWater.
+* **Zeonium**: Crystalline and like a fine powder, contains XenonGas and possibly other noble gases. Abundance may be biased towards particularly hostile planets. It can be found in crust and in atmosphere.
+
+# Pathfinder Templates
 Each template switches over to use the resources in their converters. Below is the complete list with the exception of converters created to support 3rd party mods.
 ![](https://github.com/Angel-125/Pathfinder/wiki/BrewWorksFlow.png)
 ![](https://github.com/Angel-125/Pathfinder/wiki/ClaimjumperFlow.png)
