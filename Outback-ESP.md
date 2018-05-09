@@ -8,7 +8,7 @@
 **OSE Workshop Recipe:** 25 MaterialKits  
 
 The Outback is a tiny storage container that holds a small amount of a wide variety of resources. It requires the [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111-1-0-4-Kerbal-Inventory-System-%28KIS%29-1-2-2) in order to carry it on a kerbal's back. You can radially attach the Outback to your vessel; it does not require an Engineer to do so.
-#Usage  
+# Usage  
 The Outback defaults to a KIS storage container and it doubles the number of slots available to the kerbal. To configure the Outback to store a different resource, simply right-click on the part to bring up its context menu, and press the Next or Prev buttons to change the desired resource. In the VAB/SPH, the Outback will switch to the new resource and fill the container. Out in the field, the backpack will switch to the new resource. If you have resources stored in the container, you will be asked to click the button again to confirm switching. At the top of the context menu is a status field showing you what the Outback currently holds. Even when switching resources, the Outback won't eliminate its store of EVA Propellant. Finally, if you want to show or hide the decals, simply press the Toggle Decals button.
 ![](https://github.com/Angel-125/Pathfinder/wiki/OutbackUsage.jpg)  
 
