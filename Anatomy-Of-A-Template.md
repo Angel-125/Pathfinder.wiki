@@ -2,10 +2,12 @@ Pathfinder has the ability to dynamically change a part's resources and function
 
 First, open a text editor and load up a config file from a part whose functionality you like. For instance, let's say you like the longitude and latitude readings from the stock surface scanner. By looking at the OrbitalScanner.cfg file, you'll find:
 
-MODULE  
-{  
-    name = ModuleGPS  
+```
+MODULE
+{ 
+    name = ModuleGPS
 }
+```
 
 Make a copy of the module definition, you'll need it later.
 
@@ -16,6 +18,7 @@ Finally, paste the above MODULE code into the new config file, and save it. The 
 To create a logo panel decal, [download the LogoTemplate from here](http://www.spellflight.com/KSP/LogoTemplate.psd). it consists of three layers: the background, GlowPanelBackground, and MaxDimensions layer. So long as your custom image appears within the circle defined by MaxDimensions, your image will show up file. Be sure to hide the MaxDimensions layer before saving the image. You can use any format you like that's recognized by KSP.
 
 Sample template with comments:  
+```
 PATHFINDER  
 {  
   //Optional. Name of the author who wrote the template  
@@ -54,29 +57,28 @@ PATHFINDER
   //The title of the tooltip.  
   toolTipTitle = Your First Pathfinder Lab!
 
-  //From here, you can add a variety of MODULE nodes and RESOURCE nodes that the Ponderosa will add. you can pick these from stock parts and from other mods.  
-  
-MODULE  
-{  
-    name = ModuleGPS  
-}
+  //From here, you can add a variety of MODULE nodes and RESOURCE nodes that the Ponderosa will add. you can pick these from stock parts and from other mods.
+  MODULE  
+  {  
+     name = ModuleGPS  
+  }
 
-MODULE  
-{  
-    name=ModuleBiomeScanner  
-}
+  MODULE  
+  {  
+     name=ModuleBiomeScanner  
+  }
 
-MODULE  
-{  
-    name = WBIGeologyLab  
-}
+  MODULE  
+  {  
+     name = WBIGeologyLab  
+  }
 
-RESOURCE  
-{  
-    name = ElectricCharge  
-    amount = 200  
-    maxAmount = 200  
-    isTweakable = false  
+  RESOURCE  
+  {  
+     name = ElectricCharge  
+     amount = 200  
+     maxAmount = 200  
+     isTweakable = false  
+  }
 }
-
-}
+```
