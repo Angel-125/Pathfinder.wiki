@@ -1,6 +1,8 @@
-Inspired by the [resource system proposed by NovaSilisko and HarvestR](http://i.imgur.com/08hdJyj.png) for KSP 0.19,
-Classic Stock is a Play Mode that uses a new set of resources:
-![](https://github.com/Angel-125/Pathfinder/wiki/ClassicStockResourceFlow.png)
+Classic Stock is a Play Mode inspired by the [resource system proposed by NovaSilisko and HarvestR](http://i.imgur.com/08hdJyj.png) for KSP 0.19, and which uses a new and minimal set of mine-able resources:
+* [Original Classic Stock resource flowchart](https://github.com/Angel-125/Pathfinder/wiki/ClassicStockResourceFlow.png)  
+As a niche mod, it enables many things that the Community Resource Pack does but with a working asteroid scanning function and without needing to provide a very lengthy resource library that usually goes over 50% unused at a given time by most players.
+* **New Classic Stock resource flowchart**
+![Flowchart update for Pathfinder v1.25 and later](https://i.imgur.com/lSSljoy.png)
 Each template switches over to use the resources in their converters. Below is the complete list with the exception of converters created to support 3rd party mods.
 ![](https://github.com/Angel-125/Pathfinder/wiki/BrewWorksFlow.png)
 ![](https://github.com/Angel-125/Pathfinder/wiki/ClaimjumperFlow.png)
