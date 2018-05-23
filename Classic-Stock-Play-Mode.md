@@ -13,7 +13,7 @@ As a niche mod, it enables many things that the Community Resource Pack does but
 * **Hydrokerbon**: Raw material rich in hydrons and rich in kerbons. It converts with 100% efficiency into two propellants that are greater than and equal to LiquidFuel, and can be fissioned for Propellium.
 * **IntakeLqd**: Equivalent to Atmosphere but for prospectors that operate only while splashed and submerged.
 * **Minerite**: Particular common materials not found in Ore such as salts and semi-precious crystals.
-* **Nitronite**: Nitrates, inorganic compound helpful to life forms. Fairly important for creating propellants or their oxidizers, namely MonoPropellant / BamOxide, and Oxium. This is particularly abundant at Kerbin-like worlds.
+* **Nitronite**: A powerful Nitro-bearing compound, very versatile and largely produced by microbes. It is a key component in the production of MonoPropellant and LFO, is an inefficient propellant in itself, is useful in distillers, and can be used to turn frowns upside down! It's plentiful here on Kerbin but we're not quite sure about other planets yet...
 * **Oxium**: Pure Oxygen. Less awkward than "Oxidizer" for use in potential resource chains not involved with propellants.
 * **PreciousMetals**: Rare, high value metals. Their primary purpose is for funding the next great mission but they can also serve very well in industrial processes.
 * **Propellium**: Cryogenic fuel, liquid hydrons. It is best found very near stars and at gas giants.
