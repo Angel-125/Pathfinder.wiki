@@ -52,7 +52,7 @@ _ElectricCharge:_ 3.5 units/sec
 **Output**  
 _Dirt:_ 0.00021 units/sec  
 
-#USI-LS  
+# USI-LS  
 With USI-LS installed, the Pigpen's Composter uses the following recipe:  
 **Inputs**  
 _Mulch:_ 0.0002 units/sec  
