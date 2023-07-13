@@ -6,5 +6,5 @@ You have access to the [[Ponderosa Habitat|Ponderosa-Habitat]], [Pathfinder Geol
 In Simplified Mode, only the [[Doc Science lab|Doc-Science-Lab-Configuration]] is available.  
 ## Hacienda  
 The Hacienda receives a big change in Simplified Mode. Its templates are replaced by the [[ISRU|ISRU]] and the [[Power Plant|Power-Plant]].  
-##Buckboards, Conestoga, Buffalo storage bins and Chuckwagon  
+## Buckboards, Conestoga, Buffalo storage bins and Chuckwagon  
 For your convenience, the storage containers are unaffected by Simplified Mode.
